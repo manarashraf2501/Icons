@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+}
+nav{
+    position: relative;
+}
+.searchform{
+    position: absolute;
+    top: 10%;
+    right: 10px;
+}
+.srch{
+    display: none;
+    z-index: 2000;
+}
+
+
+.cont{
+  position: relative;       
+  margin-top: 50px;
+      z-index: 1000;
+}
+
+.bg-img{
+    background-image: url('img/cover.jpg');
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.979);
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100vh;
+
+    h2{
+        text-align: left;
+        padding-top: 80px;
+        font-size: 80px;
+        margin-left: 80px;
+    }
+    .first{
+        color: #3B9797;
+    }
+    .second{
+        color: white;
+    }
+    p{
+        color:#3B9797;
+        text-align: left;
+        margin-top: 10px;
+         margin-left: 80px;
+    }
+    hr{
+        width: 100px;
+        margin-left: 80px;
+        margin-top: 20px;
+        border: 2px solid white;
+    }
+    button{
+        margin-left: 80px;
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 20px;
+        background-color:rgba(0, 0, 0, 0.5);
+        border: #e7dfdf;
+background: transparent;    
+        border: 1px solid #f5f5f5;
+        cursor: pointer;
+        border-radius: 5px;
+        font-weight: normal;
+        color: white;
+    }
+
+}
+
+.text{
+    color: #16476A;
+    padding: 2%;
+}
+    
+.social-icons {
+      gap: 40px;
+      font-size: 40px;
+      color: #3B9797;
+    }
+    .social-icons a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.3s;
+    }
+
+
+    .card{
+width: 160px;
+height: 130px;
+perspective: 1000px;
+color: #3B9797;
+}
+.icons{
+  font-size: 40px;
+  width: 60px;
+  height: 60px;
+}
+i{
+  transition: 2s;
+  transform-style:preserve-3d
+}
+.card:hover i{
+  transform: rotateY(180deg);
+}
+ .spc{
+  width: 180px;
+  height: 170px;
+
+  background-color: #fff;
+  box-shadow: 0 0 12px 14px rgba(197, 193, 193, 0.1);
+  border-radius: 7%;
+  gap: 20px;
+ }
+i{
+color: #16476A;
+}
+.icons{
+background-color: #3B9797;
+
+    }
+
+@media (max-width: 576px) {
+
+  .navbar-brand img {
+    width: 50% !important;
+  }
+
+  .navbar svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .navbar .d-flex {
+    gap: 10px !important;
+  }
+
+.social-icons{
+    font-size: 24px;
+    gap: 20px;
+}
+  .content h2 {
+    font-size: 32px;
+  }
+
+  .content p {
+    font-size: 14px;
+  }
+  .text h2{
+    font-size: 24px;
+  }
+  .text p{
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!--navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+      <div class="container">
+  
+        <a class="navbar-brand" href="#">
+          <img src="css/img/logo.png" alt="logo" class="w-25">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-5 gap-3">
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown">
+                Home
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+                <li><a class="dropdown-item" href="#">home page</a></li>
+                <li><a class="dropdown-item" href="homepg.html">about us page</a></li>
+                <li><a class="dropdown-item" href="#">fill a form</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="doctorsDropdown" role="button" data-bs-toggle="dropdown">
+              products
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="doctorsDropdown">
+                <li><a class="dropdown-item" href="#"> Dashboard</a></li>
+                <li><a class="dropdown-item" href="#">women</a></li>
+                <li><a class="dropdown-item" href="#">men</a></li>
+                <li><a class="dropdown-item" href="#">kids</a></li>
+                <li><a class="dropdown-item" href="#">uni-sex</a></li>
+                <li><a class="dropdown-item" href="#">new season collection</a></li>
+                <li><a class="dropdown-item" href="#">50% sale</a></li>
+                <li><a class="dropdown-item" href="#">30% sale</a></li>
+                <li><a class="dropdown-item" href="#">reviews</a></li>
+                
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="patientsDropdown" role="button" data-bs-toggle="dropdown">
+              Shipping
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="patientsDropdown">
+                <li><a class="dropdown-item" href="#">are you in the shipping area?</a></li>
+                <li><a class="dropdown-item" href="#">shipping details</a></li>
+                  <li><a class="dropdown-item" href="#">track your order</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="pharmacyDropdown" role="button" data-bs-toggle="dropdown">
+              Shop
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="pharmacyDropdown">
+                <li><a class="dropdown-item" href="#">Shop Online</a></li>
+                <li><a class="dropdown-item" href="#">pic up</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown">
+                Pages
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                <li><a class="dropdown-item" href="#">FAQ</a></li>
+                <li><a class="dropdown-item" href="#">Contact</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="blogDropdown" role="button" data-bs-toggle="dropdown">
+                Blog
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="blogDropdown">
+                <li><a class="dropdown-item" href="#">Articles</a></li>
+                <li><a class="dropdown-item" href="#">News</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="adminDropdown" role="button" data-bs-toggle="dropdown">
+                Admin
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="adminDropdown">
+                <li><a class="dropdown-item" href="#">Dashboard</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+          <!-- icons section -->
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="text-dark"><i class="fa-solid fa-magnifying-glass" id="searchIcon"></i></a>
+
+        <a href="#" class=" may rounded-circle bg-light d-flex align-items-center justify-content-center" style="width: 30px; height: 30px;">
+<svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#000"><path d="M192-216v-72h48v-240q0-87 53.5-153T432-763v-53q0-20 14-34t34-14q20 0 34 14t14 34v53q85 16 138.5 82T720-528v240h48v72H192Zm288-276Zm-.21 396Q450-96 429-117.15T408-168h144q0 30-21.21 51t-51 21ZM312-288h336v-240q0-70-49-119t-119-49q-70 0-119 49t-49 119v240Z"/></svg>
+        </a>
+
+        <a href="#" class=" mas rounded-circle bg-light d-flex align-items-center justify-content-center" style="width: 30px; height: 30px;">
+        <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#000"><path d="M240-384h480v-72H240v72Zm0-132h480v-72H240v72Zm0-132h480v-72H240v72ZM864-96 720-240H168q-29.7 0-50.85-21.15Q96-282.3 96-312v-480q0-29.7 21.15-50.85Q138.3-864 168-864h624q29.7 0 50.85 21.15Q864-821.7 864-792v696ZM168-312h582l42 42v-522H168v480Zm0 0v-480 480Z"/></svg>
+        </a>
+
+        <a href="#" class=" mar rounded-circle bg-light d-flex align-items-center justify-content-center" style="width: 30px; height: 30px;">
+<svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#000"><path d="M263.79-96Q234-96 213-117.21t-21-51Q192-198 213.21-219t51-21Q294-240 315-218.79t21 51Q336-138 314.79-117t-51 21Zm432 0Q666-96 645-117.21t-21-51Q624-198 645.21-219t51-21Q726-240 747-218.79t21 51Q768-138 746.79-117t-51 21ZM253-696l83 192h301l82-192H253Zm-31-72h570q14 0 20.5 11t1.5 23L702.63-476.14Q694-456 676.5-444T637-432H317l-42 72h493v72H276q-43 0-63.5-36.15-20.5-36.16.5-71.85l52-90-131-306H48v-72h133l41 96Zm114 264h301-301Z"></svg> </a>
+      </div>
+    </div>
+      </div>
+    </nav>
+<div class="srch" id="searchbar">
+     <form class="d-flex w-25 searchform" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-primary" type="submit">Search</button>
+      </form>
+</div>
+<!-- home section -->
+
+     <section class="cont">
+ 
+ <div class="bg-img">
+
+ <div class="overlay">
+  <div class="content">
+                <h2><span class="first"> AX</span><span class="second"> IT</span></h2>
+                 <P class="text-white"> Dress & confess <hr></P>
+                 <p>here you can find a collection of elegant and stylish clothing for all family.</p>
+                 
+                    <div class="btn">
+                        <button class="download" type="button">
+    Download App
+</button>
+        </div>
+       
+        </div>
+</div>
+
+     </section>
+<!-- social icons -->
+
+     <div class="Contact d-flex justify-content-between align-items-center border-bottom">
+        <div class="text d-flex flex-column">
+        <h2>Social Media</h2>
+        <p>Follow us on our social media channels:</p>
+ </div>
+ <div class="social d-flex">
+        <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-google-plus-g"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-stumbleupon"></i></a>
+      <a href="#"><i class="fas fa-rss"></i></a>
+    </div>
+    </div>
+    </div>
+  
+ <!--animated icons-->
+    <section class="services mt-4">
+      <div class="container w-100">
+        <div class="row g-3">
+          <div class=" col-sm-12 col-lg-4"> 
+          <div class=" card  justify-content-center text-center w-100 align-items-center">
+          <div class="icons rounded-circle text-center">
+            <i class="fa-solid fa-person-dress"></i>
+          </div>
+            <span class="text-center">woman clothing</span>
+</div>
+          </div>
+             <div class="  col-sm-12 col-lg-4"> 
+             <div class="card justify-content-center text-center align-items-center w-100">
+             <div class="icons rounded-circle text-center">
+              <i class="fa-solid fa-person"></i>            
+</div>
+<span class="text-center">man clothing</span>
+          </div>
+          </div>
+             <div class="  col-sm-12 col-lg-4">
+              <div class="card justify-content-center align-items-center w-100">
+          <div class="icons rounded-circle text-center">
+
+              <i class="fa-solid fa-baby"></i>
+          </div>
+           <span class="text-center"> new born clothing </span>
+
+          </div> 
+          </div>
+
+             <div class="  col-sm-12 col-lg-4">
+            <div class= "card justify-content-center align-items-center w-100">
+          <div class="icons rounded-circle text-center">
+
+              <i class="fa-solid fa-person-pregnant"></i>            
+          </div>
+          <span class="text-center"> pregnancy outfits</span>
+          </div>
+          </div>
+
+             <div class="  col-sm-12 col-lg-4">
+
+             <div class= "card justify-content-center align-items-center w-100">
+          <div class="icons rounded-circle text-center">
+
+              <i class="fa-solid fa-child"></i>           
+          </div>
+           <span class="text-center"> kids clothing</span>
+</div>
+</div>
+
+             <div class=" col-sm-12 col-lg-4">  
+              <div class="card justify-content-center align-items-center w-100">
+          <div class="icons rounded-circle text-center">
+
+              <i class="fa-solid fa-mars-and-venus"></i>           
+               
+</div>
+<span class="text-center">uni-sex outfits</span>
+          </div>
+          </div>
+
+             
+        </div>
+
+      </div>
+
+    </section>
+
+<script>
+var search= document.getElementById('searchbar');
+var searchIcon= document.getElementById('searchIcon');
+searchIcon.addEventListener('click', function(){
+  search.style.display = 'block';
+})
+searchIcon.addEventListener('mouseover', function(){
+  search.style.display = 'none';
+})
+</script>
+
+</body>
+</html>
